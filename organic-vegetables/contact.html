@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="联系重庆江津有机蔬菜基地，电话微信咨询下单，支持批发零售团购配送，重庆全城可达">
+    <meta name="keywords" content="重庆蔬菜批发联系方式,花生芽订购,重庆有机蔬菜配送,蔬菜基地电话">
+    <title>联系我们 - 重庆江津有机蔬菜基地</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 顶部导航 -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">重庆江津有机蔬菜基地</div>
+            <ul class="nav-menu">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="products.html">产品中心</a></li>
+                <li><a href="about.html">关于我们</a></li>
+                <li><a href="contact.html" class="active">联系我们</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 页面标题 -->
+    <section class="page-header">
+        <div class="container">
+            <h1>联系我们</h1>
+            <p>24小时接单咨询 · 重庆全城配送</p>
+        </div>
+    </section>
+
+    <!-- 联系方式 -->
+    <section class="contact-content">
+        <div class="container">
+            <!-- 联系信息卡片 -->
+            <div class="contact-info-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">📞</div>
+                    <h3>联系电话</h3>
+                    <a href="tel:023-12345678" class="contact-value">023-12345678</a>
+                    <p class="contact-note">24小时接单咨询</p>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">💬</div>
+                    <h3>微信咨询</h3>
+                    <p class="contact-value">cqyjsc2026</p>
+                    <p class="contact-note">添加微信获取详细报价、下单</p>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">📍</div>
+                    <h3>基地地址</h3>
+                    <p class="contact-value">重庆江津区XX镇XX村</p>
+                    <p class="contact-note">导航搜索"重庆江津有机蔬菜基地"即可到达</p>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">🚗</div>
+                    <h3>配送范围</h3>
+                    <p class="contact-value">重庆全城</p>
+                    <p class="contact-note">郊区优先配送，主城当日达<br>批量订货可免费配送</p>
+                </div>
+            </div>
+
+            <!-- 微信二维码 -->
+            <div class="wechat-qr-section">
+                <h2>扫码添加微信</h2>
+                <div class="qr-placeholder">
+                    <!-- 此处插入微信二维码图片，建议尺寸400x400 -->
+                    <p>请在此处替换为<br>您的微信二维码</p>
+                </div>
+                <p class="qr-note">扫码添加微信，获取实时报价与下单</p>
+            </div>
+
+            <!-- 简易下单表单 -->
+            <div class="order-form-section">
+                <h2>在线提交需求</h2>
+                <p class="form-intro">填写下方表单，我们将尽快与您联系</p>
+                
+                <form id="orderForm" class="order-form">
+                    <div class="form-group">
+                        <label for="name">姓名 <span class="required">*</span></label>
+                        <input type="text" id="name" name="name" required placeholder="请输入您的姓名">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">联系电话 <span class="required">*</span></label>
+                        <input type="tel" id="phone" name="phone" required placeholder="请输入您的手机号">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="product">需求品类 <span class="required">*</span></label>
+                        <select id="product" name="product" required>
+                            <option value="">请选择</option>
+                            <option value="花生芽">花生芽</option>
+                            <option value="豌豆苗">豌豆苗（即将上市）</option>
+                            <option value="瓢儿白">瓢儿白（即将上市）</option>
+                            <option value="其他">其他蔬菜</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="quantity">需求量 <span class="required">*</span></label>
+                        <input type="text" id="quantity" name="quantity" required placeholder="如：50斤、100斤">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="delivery">配送方式 <span class="required">*</span></label>
+                        <select id="delivery" name="delivery" required>
+                            <option value="">请选择</option>
+                            <option value="配送">配送上门</option>
+                            <option value="自提">基地自提</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="note">备注（可选）</label>
+                        <textarea id="note" name="note" rows="4" placeholder="如有其他需求，请在此说明"></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary btn-submit">提交需求</button>
+                </form>
+                
+                <div id="formMessage" class="form-message"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 底部信息 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="copyright">重庆江津有机蔬菜基地 © 2026 版权所有</p>
+                <div class="footer-contact">
+                    <a href="tel:023-12345678" class="contact-link">📞 023-12345678</a>
+                    <span class="contact-link">💬 微信：cqyjsc2026</span>
+                </div>
+            </div>
+            <div class="footer-links">
+                <a href="index.html" class="footer-link">返回首页</a>
+                <a href="products.html" class="footer-link">查看产品</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 简单的表单提交JS -->
+    <script>
+        document.getElementById('orderForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // 显示提交成功消息
+            const messageDiv = document.getElementById('formMessage');
+            messageDiv.innerHTML = '✅ 已收到您的需求，我们将尽快联系您！';
+            messageDiv.style.display = 'block';
+            messageDiv.style.color = '#2d5016';
+            messageDiv.style.backgroundColor = '#e8f5e9';
+            messageDiv.style.padding = '15px';
+            messageDiv.style.borderRadius = '5px';
+            messageDiv.style.marginTop = '20px';
+            messageDiv.style.textAlign = 'center';
+            
+            // 清空表单
+            this.reset();
+            
+            // 3秒后隐藏消息
+            setTimeout(function() {
+                messageDiv.style.display = 'none';
+            }, 3000);
+        });
+    </script>
+</body>
+</html>
